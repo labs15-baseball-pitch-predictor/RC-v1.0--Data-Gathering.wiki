@@ -12,9 +12,10 @@ seasons = ['df_' + str(i) for i in range(10,19)]
 ```
 
 ## Next create an empty dictionary and use a for loop to populate it with key value pairs consisting of dataframe names as keys and the dataframes as values
-season_dataframes = {}
 
 ```python
+season_dataframes = {}
+
 for i in list(zip(filenames, seasons)):
         path = "RC-v1.0--Data-Gathering/season_pickles/" + i[0]
         season_dataframes[i[1]] = pd.read_pickle(path, compression='zip')
