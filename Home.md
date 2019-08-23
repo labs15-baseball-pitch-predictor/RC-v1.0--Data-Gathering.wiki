@@ -28,3 +28,15 @@ season_dataframes['df_16']
 ```python
 all_pitches = pd.concat(season_dataframes.values())
 ```
+# Preform Analysis on Concatenated DataFrame
+
+## First, slice the DataFrame with the desired condition(s)
+```python
+pitcher_id = 425844.0
+sample_pitcher = all_pitches[all_pitches['pitcher'] == pitcher_id]
+```
+## Then, create a cross tabulation of various features
+
+```python
+sample_crosstab = pd.crosstab(sample_pitcher['game_year'], sample_pitcher['pitch_name'], normalize = 'index')
+```
