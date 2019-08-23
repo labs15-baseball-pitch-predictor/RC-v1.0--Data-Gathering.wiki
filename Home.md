@@ -4,9 +4,7 @@ Welcome to the RC-v1.0--Data-Gathering wiki!
 
 ## First create a list of filenames and a list of dataframe names, both represented as strings
 ```python
-filenames = ['pitches_2010.pkl',  'pitches_2011.pkl',  'pitches_2012.pkl',
-             'pitches_2013.pkl',  'pitches_2014.pkl',  'pitches_2015.pkl',
-             'pitches_2016.pkl',  'pitches_2017.pkl',  'pitches_2018.pkl']
+filenames = ['pitches_' + str(i) + '.pkl' for i in range(2010,2019)]
 
 seasons = ['df_' + str(i) for i in range(10,19)]
 ```
