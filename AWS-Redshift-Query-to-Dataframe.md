@@ -26,7 +26,7 @@ con = psycopg2.connect(
         host='examplecluster.cdbpwaymevt5.us-east-2.redshift.amazonaws.com', 
         port= '5439',
         user= 'awsuser',
-        password= '47Westrange')
+        password= 'ENV PASSWORD')
 cur = con.cursor()
 
 ```
