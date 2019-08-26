@@ -1,24 +1,24 @@
 ### Import list of column names
 
-<pre><code>python
+```python
 
 from column_names import col_names
 
-</code></pre>
+```
 
 
 ### Install PsycoPG2
 
-<pre><code>
+```
 
 !pip install -y -c anaconda psycopg2
 
-</code></pre>
+```
 
 
 ### Connect to Redshift
 
-<pre><code>python
+```python
 
 import psycopg2  
 con = psycopg2.connect(
@@ -29,29 +29,29 @@ con = psycopg2.connect(
         password= '47Westrange')
 cur = con.cursor()
 
-</code></pre>
+```
 
 
 ### Query Redshift
-<pre><code>python
+```python
 
 cur.execute("""SELECT * FROM pitches
                WHERE pitcher = 425844""")
 
-</code></pre>
+```
 
 
 ### Convert Query Results to DataFrame
-<pre><code>python
+```python
 
 df = pd.DataFrame(cur.fetchall(), columns = col_names)
 
-</code></pre>
+```
 
 ### Close the Connection
-<pre><code>python
+```python
 
 cur.close() 
 con.close()
 
-</code></pre>
+```
