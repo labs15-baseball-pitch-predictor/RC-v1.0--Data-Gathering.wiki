@@ -11,7 +11,7 @@ from column_names import col_names
 
 ```
 
-!pip install -y -c anaconda psycopg2
+!pip install psycopg2-binary
 
 ```
 
